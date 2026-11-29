@@ -1,0 +1,1 @@
+Publikasi: unggah seluruh isi folder ini ke hosting statis HTTPS (misalnya GitHub Pages). index.html harus berada di root situs. PWA dan cache offline memerlukan HTTPS. Progres tersimpan di browser, bukan server. Game fiksi independen, aset AI. Uji Android sebelum publikasi.
